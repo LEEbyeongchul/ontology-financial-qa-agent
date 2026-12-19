@@ -8,7 +8,7 @@
 - 데이터: 주최 측이 준 상품 데이터 53,375행 + 직접 수집한 구성종목 등 약 105만 행
 - 사용 기술: Python 3.12, SQLite, FastAPI, HyperCLOVA X (HCX-005)
 
-## 맡은 일
+## 나의 역할
 
 상품군별로 나눠서 저는 ETF를 맡았습니다.
 
@@ -81,4 +81,4 @@ pytest -q                                 # DB가 없으면 관련 테스트는 
 
 평가 기간 2주 동안 네이버 클라우드에서 서버를 운영했습니다. 배포 과정은 [배포 절차](docs/10_배포_절차.md)와 [인프라 구성](docs/11_인프라_구성.md)에 정리했습니다.
 
-팀 작업 저장소에서 공개할 수 있는 코드와 문서만 옮긴 저장소입니다.
+[팀 작업 저장소](https://github.com/Song-exp/miraeassetfesta)에서 공개할 수 있는 코드와 문서만 옮긴 저장소입니다. 제 작업 기록은 [커밋 목록](https://github.com/Song-exp/miraeassetfesta/commits?author=LEEbyeongchul)에서 볼 수 있습니다.
